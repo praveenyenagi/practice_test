@@ -37,4 +37,5 @@ environments:
     username: "prod_user"
     password: "prod_pass"
 
-    wego:
+  first_env:
+    base_url: "https://www.runningwarehouse.com"

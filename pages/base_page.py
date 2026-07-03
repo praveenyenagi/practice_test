@@ -4,6 +4,7 @@ This class is the foundation of the Page Object Model pattern.
 """
 
 import allure
+from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.common.exceptions import TimeoutException
@@ -15,6 +16,7 @@ class BasePage:
     Base class for all page objects. Contains common methods that can be used
     across all page objects to maintain the DRY (Don't Repeat Yourself) principle.
     """
+
 
     def __init__(self, driver):
         """
@@ -103,3 +105,6 @@ class BasePage:
         except Exception as e:
             self.logger.error(f"Failed to navigate to {url}. Error: {e}")
             raise
+
+
+

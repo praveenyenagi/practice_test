@@ -47,6 +47,8 @@ class BaseTest:
             self.driver.implicitly_wait(self.env.config['browser']['implicit_wait'])
             self.driver.set_page_load_timeout(self.env.config['browser']['page_load_timeout'])
 
+        with allure.step("Navigate to url"):
+            self.driver.get(self.env.get_base_url())
         yield
 
         with allure.step("Test Teardown"):
