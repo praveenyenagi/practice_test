@@ -1,0 +1,11 @@
+• Maintained a hybrid test automation framework using Selenium WebDriver with Python and PyTest, reducing regression testing time by 
+40%. 
+• Implemented Page Object Model (POM) design pattern to improve script reusability and ease of maintenance across multiple web 
+applications. 
+• Performed API testing using Postman to validate GET/POST/PUT/DELETE requests during backend releases. 
+• Integrated automated test suites with Jenkins to enable scheduled and on-commit test execution as part of the CI/CD pipeline. 
+• Used Git and GitHub for source code versioning, branching strategies, and collaborative code reviews with the development team. 
+• Performed manual functional, regression, smoke, and sanity testing for new features and bug fixes prior to release sign-off. 
+• Authored and maintained detailed test cases, test plans, and traceability matrices; logged and tracked defects to closure using JIRA. 
+• Collaborated with developers and business analysts in daily stand-ups and sprint planning; generated HTML/Allure execution reports for 
+stakeholders. 
