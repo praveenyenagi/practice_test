@@ -1,0 +1,9 @@
+ Automation Tools: Selenium WebDriver, PyTest,  Page Object Model (POM) 
+• Programming/Scripting: Python 
+• API Testing: Postman, REST API validation 
+• CI/CD & Build Tools: Jenkins 
+• Version Control: Git, GitHub (branching, pull requests, merge conflict resolution) 
+• Manual Testing: Functional, Regression, Smoke, Sanity, UAT, Exploratory Testing 
+• Test Management/Defect Tracking: JIRA 
+• Databases: SQL ( query writing for backend validation) 
+• Methodologies: Agile/Scrum, STLC, SDLC 
